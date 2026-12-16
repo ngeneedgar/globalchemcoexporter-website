@@ -1,3 +1,4 @@
+import ContactForm from '@/components/ContactForm';
 import CopyEmail from '@/components/CopyEmail';
 import Link from 'next/link';
 import { site, siteHost } from '@/lib/site';
@@ -13,7 +14,7 @@ export default function ContactPage() {
 <nav className="nav-3" aria-label="Breadcrumb">
 <Link className="link-13" href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
 <div className="box-25"><div><h1 className="title-2">Contact</h1>
-<p className="text-12">For general corporate correspondence, please contact us by email.</p>
+<p className="text-12">For general corporate correspondence, please contact us by email or with the form below.</p>
 </div>
 <div className="box-26"><img className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" fetchPriority="high" /></div>
 </div>
@@ -31,6 +32,13 @@ export default function ContactPage() {
 <p className="text-7">{siteHost}</p>
 </div>
 </div>
+</div>
+</div>
+</section>
+<section className="section-3" aria-labelledby="send-heading">
+<div className="box-5"><div className="box-6"><div><h2 className="heading-1" id="send-heading">Send a message</h2>
+<p className="text-2 form-intro">For general corporate enquiries. We do not take orders or quote prices through this form.</p></div>
+<ContactForm />
 </div>
 </div>
 </section>

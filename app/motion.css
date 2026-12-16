@@ -225,4 +225,63 @@ html.menu-open .header-1 { transform: none; }
 }
 
 /* Keep anchored sections clear of the sticky header */
-[id], main h2 { scroll-margin-top: 96px; }
+[id], main h2, .form-done { scroll-margin-top: 96px; }
+
+/* ==========================================================================
+   Contact form
+   ========================================================================== */
+.form-intro { margin-top: 16px; }
+.contact-form { display: grid; gap: 4px; min-width: 0; }
+.field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 0 16px; }
+.field { display: grid; gap: 8px; min-width: 0; }
+.field label { font-size: 16px; font-weight: 600; color: var(--ink); }
+.field .optional { font-weight: 400; color: var(--text-muted); }
+.field input, .field textarea {
+  width: 100%; box-sizing: border-box; min-height: 52px; padding: 12px 16px;
+  border: 1px solid #b7c4c9; border-radius: 0; background: #fff; color: var(--ink);
+  font: 400 17px/1.5 var(--font); /* 16px+ stops iOS zooming on focus */
+  -webkit-appearance: none; appearance: none;
+  transition: border-color var(--t-quick), box-shadow var(--t-quick) var(--ease-out), background-color var(--t-quick);
+}
+.field textarea { min-height: 160px; resize: vertical; }
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--link); box-shadow: 0 0 0 3px rgba(37, 200, 255, .35); }
+.field[data-invalid] input, .field[data-invalid] textarea { border-color: #b3261e; background: #fffafa; }
+.field[data-invalid] input:focus, .field[data-invalid] textarea:focus { box-shadow: 0 0 0 3px rgba(179, 38, 30, .2); }
+.field-error { margin: 0; min-height: 22px; font-size: 15px; line-height: 1.45; color: #b3261e; }
+.field-error:not(:empty) { animation: err-in 260ms var(--ease-out); }
+@keyframes err-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.field-foot { display: flex; justify-content: space-between; gap: 16px; }
+.field-count { margin: 0; font-size: 14px; color: var(--text-muted); font-variant-numeric: tabular-nums; white-space: nowrap; transition: color var(--t-quick); }
+.field-count[data-near] { color: #b3261e; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+.form-notice { margin: 4px 0 8px; padding: 12px 16px; border-left: 3px solid #b3261e; background: #fff1f0; color: #7d1a14; font-size: 16px; line-height: 1.5; animation: err-in 300ms var(--ease-out); }
+.form-actions { display: grid; gap: 16px; margin-top: 8px; }
+.submit-btn { width: 100%; justify-content: center; cursor: pointer; font-family: var(--font); }
+@media (min-width: 560px) { .submit-btn { width: auto; justify-self: start; } }
+.submit-btn:disabled { cursor: progress; }
+.submit-spinner {
+  display: none; width: 18px; height: 18px; border-radius: 50%;
+  border: 2px solid rgba(10, 28, 36, .25); border-top-color: var(--ink);
+  animation: spin 700ms linear infinite;
+}
+.submit-btn[data-state="sending"] .submit-spinner { display: inline-block; }
+.submit-btn[data-state="sending"] .icon-1 { display: none; }
+.submit-btn[data-state="sending"]::before { transform: translateX(110%); transition: transform 1.2s var(--ease-in-out); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.form-privacy { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-muted); }
+
+/* Success: ring and tick draw in */
+.form-done { display: grid; gap: 12px; justify-items: start; padding: 32px; background: #fff; outline: none; animation: rise 600ms var(--ease-out) both;
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 28px 100%, 0 calc(100% - 28px)); }
+.form-done .text-7 { margin: 0; }
+.done-check { stroke: #1f8a4c; }
+.done-check circle { stroke-dasharray: 164; stroke-dashoffset: 164; animation: draw 700ms var(--ease-out) 100ms forwards; }
+.done-check path { stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw 400ms var(--ease-out) 650ms forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.form-again { padding: 0; border: 0; background: none; cursor: pointer; font-family: var(--font); }
+
+@media (prefers-reduced-motion: reduce) {
+  .done-check circle, .done-check path { stroke-dashoffset: 0; animation: none; }
+  .submit-spinner { animation-duration: 1.4s !important; }
+}
