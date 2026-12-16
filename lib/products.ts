@@ -122,7 +122,7 @@ export const products: Product[] = [
     formula: 'NH₄H₂PO₄',
     cas: '7722-76-1',
     hs: '3105.40',
-    image: { src: '/images/sector-phosphate.jpg', alt: 'Grey phosphate granules' },
+    image: { src: '/images/products/map.jpg', alt: 'Sample of monoammonium phosphate (MAP) crystals in a glass dish', credit: 'Milda 444, Wikimedia Commons, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Dihydrogenfosfore%C4%8Dnan_amonn%C3%BD.jpg' },
     summary: 'The highest phosphate content of the common granular fertilizers.',
     about: [
       'MAP contains 52% P₂O₅ and 11% nitrogen. Its lower ammonium content makes it gentler on germinating seed than DAP.',

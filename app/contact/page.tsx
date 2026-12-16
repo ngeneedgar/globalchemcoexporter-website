@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import ContactForm from '@/components/ContactForm';
 import CopyEmail from '@/components/CopyEmail';
+import LocationMap from '@/components/LocationMap';
 import Link from 'next/link';
 import { site, siteHost } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
@@ -36,7 +37,14 @@ export default function ContactPage() {
 </div>
 </div>
 </section>
-<section className="section-3" aria-labelledby="send-heading">
+<section className="section-3" aria-labelledby="find-heading">
+<div className="box-5"><div className="box-6"><div><h2 className="heading-1" id="find-heading">Find us</h2>
+<p className="text-2 form-intro">{site.address.street}, {site.address.postalCode} {site.address.city}, {site.address.country}</p></div>
+<LocationMap address={`${site.address.street}, ${site.address.postalCode} ${site.address.city}`} query={`${site.address.street}, ${site.address.postalCode} ${site.address.city}, ${site.address.country}`} />
+</div>
+</div>
+</section>
+<section className="section-2" aria-labelledby="send-heading">
 <div className="box-5"><div className="box-6"><div><h2 className="heading-1" id="send-heading">Send a message</h2>
 <p className="text-2 form-intro">For general corporate enquiries. We do not take orders or quote prices through this form.</p></div>
 <ContactForm />
