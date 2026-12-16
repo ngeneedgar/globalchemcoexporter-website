@@ -2,9 +2,9 @@
 export const site = {
   name: 'Globalchemcoexporter',
   logoAlt: 'Globalchemco Exporter',
-  // Placeholder until the domain is registered. Set NEXT_PUBLIC_SITE_URL in Vercel to override.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.globalchemexporter.com',
-  email: 'info@globalchemexporter.com',
+  // Live domain. NEXT_PUBLIC_SITE_URL in Vercel overrides it (e.g. for staging).
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.globalchemcoexporter.com',
+  email: 'info@globalchemcoexporter.com',
   address: {
     street: 'Rosentalstrasse 67',
     postalCode: '4058',

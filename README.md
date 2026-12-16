@@ -19,10 +19,8 @@
 
 ## Deploy on Vercel
 
-Import this folder as a project (Vercel detects Next.js). Until the domain is registered the site
-uses the placeholder `https://www.globalchemexporter.com` for canonical links and the sitemap.
-When the domain is live, add it under Project → Domains and set `NEXT_PUBLIC_SITE_URL`
-(e.g. `https://www.example.com`), or edit `lib/site.ts`.
+Live at https://www.globalchemcoexporter.com (the bare domain redirects to `www`). Every push to
+`main` on GitHub deploys automatically. The domain and email are set in `lib/site.ts`.
 
 ## Contact form
 
