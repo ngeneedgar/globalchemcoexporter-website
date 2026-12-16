@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import { pageMeta } from '@/lib/meta';
@@ -14,7 +15,7 @@ export default function ResponsibleTradePage() {
 <div className="box-25"><div><h1 className="title-2">Responsible trade</h1>
 <p className="text-12">Requirements vary by substance, grade, jurisdiction and use. We make no blanket statement of compliance, approval or suitability.</p>
 </div>
-<div className="box-26"><img className="image-2" src="/images/shipping-containers.jpg" width="1440" height="900" alt="Stacked shipping containers" fetchPriority="high" /></div>
+<div className="box-26"><Image className="image-2" src="/images/shipping-containers.jpg" width="1440" height="900" alt="Stacked shipping containers" sizes="100vw" preload /></div>
 </div>
 </div>
 </section>

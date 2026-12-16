@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import ContactForm from '@/components/ContactForm';
 import CopyEmail from '@/components/CopyEmail';
 import Link from 'next/link';
@@ -16,7 +17,7 @@ export default function ContactPage() {
 <div className="box-25"><div><h1 className="title-2">Contact</h1>
 <p className="text-12">For general corporate correspondence, please contact us by email or with the form below.</p>
 </div>
-<div className="box-26"><img className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" fetchPriority="high" /></div>
+<div className="box-26"><Image className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" sizes="100vw" preload /></div>
 </div>
 </div>
 </section>

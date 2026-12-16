@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import InquiryForm from '@/components/InquiryForm';
@@ -24,7 +25,7 @@ export default function ProductsPage() {
               <h1 className="title-2">Fertilizer products</h1>
               <p className="text-12">Nitrogen, phosphate, potash and compound fertilizers for international buyers, in bags or in bulk.</p>
             </div>
-            <div className="box-26"><img className="image-2" src="/images/sector-compound.jpg" width={1000} height={750} alt="Multi-coloured compound fertilizer granules" fetchPriority="high" /></div>
+            <div className="box-26"><Image className="image-2" src="/images/sector-compound.jpg" width={1000} height={750} alt="Multi-coloured compound fertilizer granules" sizes="100vw" preload /></div>
           </div>
         </div>
       </section>
@@ -36,7 +37,7 @@ export default function ProductsPage() {
             {products.map((p) => (
               <Link key={p.slug} href={`/products/${p.slug}`} className="product-card">
                 <div className="product-card-media">
-                  <img className="image-2" src={p.image.src} width={760} height={570} alt={p.image.alt} loading="lazy" />
+                  <Image className="image-2" src={p.image.src} width={760} height={570} alt={p.image.alt} sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" />
                   <span className="grade-badge">{p.grade}</span>
                 </div>
                 <div className="product-card-body">

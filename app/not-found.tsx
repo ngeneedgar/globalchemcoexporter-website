@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 
@@ -13,7 +14,7 @@ export default function NotFound() {
 <div className="box-25"><div><h1 className="title-2">Page not found</h1>
 <p className="text-12">The page may have moved, or the address may contain an error.</p>
 </div>
-<div className="box-26"><img className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" fetchPriority="high" /></div>
+<div className="box-26"><Image className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" sizes="100vw" preload /></div>
 </div>
 </div>
 </section>

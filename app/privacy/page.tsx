@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
@@ -21,7 +22,7 @@ export default function PrivacyPage() {
               <h1 className="title-2">Privacy notice</h1>
               <p className="text-12">{VERSION} · {DATE}</p>
             </div>
-            <div className="box-26"><img className="image-2" src="/images/sector-potash.jpg" width={760} height={570} alt="" fetchPriority="high" /></div>
+            <div className="box-26"><Image className="image-2" src="/images/sector-potash.jpg" width={760} height={570} alt="" sizes="100vw" preload /></div>
           </div>
         </div>
       </section>

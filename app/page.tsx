@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import { pageMeta } from '@/lib/meta';
@@ -20,7 +21,7 @@ export default function HomePage() {
 <main id="main">
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
 <section className="section-1">
-<img className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="" fetchPriority="high" /><div className="hero-shade"></div>
+<Image className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="" sizes="100vw" preload /><div className="hero-shade"></div>
 <div className="box-2"><div className="box-3"><h1 className="title-1"><span className="span-1">Chemical expertise.</span> <span className="span-1">Global reach.</span></h1>
 <p className="text-1">Globalchemcoexporter is an international chemical sourcing and export business. Our approach places technical clarity, responsible trade and professional communication at the centre of our corporate identity.</p>
 <div className="box-4"><Link className="link-5" href="/about">Explore our company<Arrow /></Link><Link className="link-6" href="/responsible-trade">Responsible trade<Arrow /></Link></div>
@@ -38,28 +39,28 @@ export default function HomePage() {
 <div className="box-5"><div className="box-7"><h2 className="heading-1">Fertilizer sectors</h2>
 <Link className="link-7" href="/products">View all products<Arrow /></Link></div>
 <div className="box-8"><article className="article-1">
-<div className="box-9"><img className="image-2" src="/images/sector-nitrogen.jpg" width="760" height="570" alt="White fertilizer granules" loading="lazy" /></div>
+<div className="box-9"><Image className="image-2" src="/images/sector-nitrogen.jpg" width="760" height="570" alt="White fertilizer granules" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
 <div className="box-10"><h3 className="subheading-1">Nitrogen</h3>
 <div className="box-11"><p className="text-3">Nitrogen compounds support leaf and stem growth in crops and feed a wide range of industrial processes.</p>
 </div>
 <Link className="link-7" href="/products/urea">Discover more<Arrow /></Link></div>
 </article>
 <article className="article-1">
-<div className="box-9"><img className="image-2" src="/images/sector-phosphate.jpg" width="1000" height="750" alt="Dark grey fertilizer granules" loading="lazy" /></div>
+<div className="box-9"><Image className="image-2" src="/images/sector-phosphate.jpg" width="1000" height="750" alt="Dark grey fertilizer granules" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
 <div className="box-10"><h3 className="subheading-1">Phosphate</h3>
 <div className="box-11"><p className="text-3">Phosphates carry phosphorus, an element that plants need for roots, energy transfer and seed formation.</p>
 </div>
 <Link className="link-7" href="/products/dap">Discover more<Arrow /></Link></div>
 </article>
 <article className="article-1">
-<div className="box-9"><img className="image-2" src="/images/sector-potash.jpg" width="760" height="570" alt="Pink and white mineral crystals" loading="lazy" /></div>
+<div className="box-9"><Image className="image-2" src="/images/sector-potash.jpg" width="760" height="570" alt="Pink and white mineral crystals" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
 <div className="box-10"><h3 className="subheading-1">Potash</h3>
 <div className="box-11"><p className="text-3">Potash is the common name for potassium salts, which help plants to regulate water.</p>
 </div>
 <Link className="link-7" href="/products/mop">Discover more<Arrow /></Link></div>
 </article>
 <article className="article-1">
-<div className="box-9"><img className="image-2" src="/images/sector-compound.jpg" width="1000" height="750" alt="Blended fertilizer granules in several colours" loading="lazy" /></div>
+<div className="box-9"><Image className="image-2" src="/images/sector-compound.jpg" width="1000" height="750" alt="Blended fertilizer granules in several colours" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
 <div className="box-10"><h3 className="subheading-1">Compound fertilizers</h3>
 <div className="box-11"><p className="text-3">Compound fertilizers combine nitrogen, phosphorus and potassium in stated ratios.</p>
 </div>
@@ -81,13 +82,13 @@ export default function HomePage() {
 </section>
 <section className="section-4">
 <div className="box-5"><div className="box-17"><article className="article-2">
-<div className="box-18"><img className="image-2" src="/images/shipping-containers.jpg" width="1440" height="900" alt="Stacked shipping containers" loading="lazy" /></div>
+<div className="box-18"><Image className="image-2" src="/images/shipping-containers.jpg" width="1440" height="900" alt="Stacked shipping containers" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
 <div className="box-19"><h2 className="heading-3">Responsible trade</h2>
 <p className="text-5">Rules change with the substance, the grade, the destination and the use. We treat that review as part of the work.</p>
 <Link className="link-8" href="/responsible-trade">Our commitments<Arrow /></Link></div>
 </article>
 <article className="article-2">
-<div className="box-18"><img className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" loading="lazy" /></div>
+<div className="box-18"><Image className="image-2" src="/images/hero-hexagons.jpg" width="1800" height="940" alt="Hexagonal glass crystals in green and blue" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
 <div className="box-19"><h2 className="heading-3">Our values</h2>
 <p className="text-5">Integrity, technical discipline, responsibility and professionalism guide how we communicate.</p>
 <Link className="link-8" href="/about">What we stand for<Arrow /></Link></div>

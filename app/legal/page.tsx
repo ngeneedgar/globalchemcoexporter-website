@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { pageMeta } from '@/lib/meta';
 import { site } from '@/lib/site';
@@ -14,7 +15,7 @@ export default function LegalPage() {
 <div className="box-25"><div><h1 className="title-2">Legal notice</h1>
 <p className="text-12">How to use the information on this website.</p>
 </div>
-<div className="box-26"><img className="image-2" src="/images/sector-potash.jpg" width="760" height="570" alt="Pink and white mineral crystals" fetchPriority="high" /></div>
+<div className="box-26"><Image className="image-2" src="/images/sector-potash.jpg" width="760" height="570" alt="Pink and white mineral crystals" sizes="100vw" preload /></div>
 </div>
 </div>
 </section>

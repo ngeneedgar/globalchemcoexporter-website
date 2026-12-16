@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import { pageMeta } from '@/lib/meta';
@@ -15,7 +16,7 @@ export default function QualityPage() {
 <div className="box-25"><div><h1 className="title-2">Quality &amp; stewardship</h1>
 <p className="text-12">Responsible chemical trade begins with accurate information. We recognize the importance of substance identity, product-specific documentation and the assessment of applicable safety and regulatory requirements.</p>
 </div>
-<div className="box-26"><img className="image-2" src="/images/sample-jars.jpg" width="1440" height="900" alt="Glass sample jars filled with granules" fetchPriority="high" /></div>
+<div className="box-26"><Image className="image-2" src="/images/sample-jars.jpg" width="1440" height="900" alt="Glass sample jars filled with granules" sizes="100vw" preload /></div>
 </div>
 </div>
 </section>

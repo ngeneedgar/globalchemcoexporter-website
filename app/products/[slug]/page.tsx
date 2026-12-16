@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Arrow from '@/components/Arrow';
@@ -17,7 +18,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const p = getProduct((await params).slug);
   if (!p) return {};
-  return pageMeta(`${p.name} ${p.grade} | ${site.name}`, `${p.summary} Typical specifications, packaging and inquiries.`, `/products/${p.slug}`);
+  return pageMeta(`${p.name} ${p.grade} | ${site.name}`, `${p.summary} Typical specifications, packaging and inquiries.`, `/products/${p.slug}`, { image: `/products/${p.slug}/opengraph-image`, imageAlt: `${p.name} ${p.grade}, fertilizer from ${site.name}` });
 }
 
 export default async function ProductPage({ params }: Props) {
@@ -57,7 +58,7 @@ export default async function ProductPage({ params }: Props) {
               </div>
             </div>
             <div className="box-26">
-              <img className="image-2" src={p.image.src} width={760} height={570} alt={p.image.alt} fetchPriority="high" />
+              <Image className="image-2" src={p.image.src} width={760} height={570} alt={p.image.alt} sizes="100vw" preload />
             </div>
           </div>
           {p.image.credit && <p className="photo-credit">Photo: <a href={p.image.creditUrl} rel="noopener">{p.image.credit}</a></p>}
@@ -137,7 +138,7 @@ export default async function ProductPage({ params }: Props) {
             {others.map((o) => (
               <Link key={o.slug} href={`/products/${o.slug}`} className="product-card">
                 <div className="product-card-media">
-                  <img className="image-2" src={o.image.src} width={760} height={570} alt={o.image.alt} loading="lazy" />
+                  <Image className="image-2" src={o.image.src} width={760} height={570} alt={o.image.alt} sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" />
                   <span className="grade-badge">{o.grade}</span>
                 </div>
                 <div className="product-card-body">

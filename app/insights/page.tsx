@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import { pageMeta } from '@/lib/meta';
@@ -14,7 +15,7 @@ export default function InsightsPage() {
 <div className="box-25"><div><h1 className="title-2">Insights</h1>
 <p className="text-12">Short explainers on the language and documents of chemical trade.</p>
 </div>
-<div className="box-26"><img className="image-2" src="/images/sector-compound.jpg" width="1000" height="750" alt="Blended fertilizer granules in several colours" fetchPriority="high" /></div>
+<div className="box-26"><Image className="image-2" src="/images/sector-compound.jpg" width="1000" height="750" alt="Blended fertilizer granules in several colours" sizes="100vw" preload /></div>
 </div>
 </div>
 </section>
