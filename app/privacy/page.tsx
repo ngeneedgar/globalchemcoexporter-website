@@ -85,6 +85,11 @@ export default function PrivacyPage() {
               <li>IT support</li>
             </ul>
             <p>We have written processing agreements with these providers. We disclose data to authorities only where we are legally obliged to.</p>
+            <p>
+              The contact page shows a map from OpenStreetMap (OpenStreetMap Foundation, United Kingdom). When that page is opened, your browser
+              loads the map directly from OpenStreetMap, which receives your IP address and browser details. See the{' '}
+              <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener">OpenStreetMap Foundation privacy policy</a>.
+            </p>
 
             <h2>6. Transfers abroad</h2>
             <p>
