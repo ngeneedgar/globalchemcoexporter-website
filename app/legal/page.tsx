@@ -21,12 +21,12 @@ export default function LegalPage() {
 <section className="section-2">
 <div className="box-5"><div className="box-6"><h2 className="heading-1">Legal information</h2>
 <div>
-<p className="text-13">{site.name} is operated by {site.legal.entity}, entered in the {site.legal.register.charAt(0).toLowerCase() + site.legal.register.slice(1)}.</p>
+<p className="text-13">{site.name} is operated by {site.legal.entity}, {site.legal.legalForm} entered in the {site.legal.register}.</p>
 <dl className="legal-list">
 <div><dt>Registered office</dt><dd>{site.address.street}, {site.address.postalCode} {site.address.city}, {site.address.country}</dd></div>
 <div><dt>Commercial register</dt><dd>Canton of Basel-Stadt · UID {site.legal.uid}</dd></div>
 <div><dt>Represented by</dt><dd>{site.legal.representative}</dd></div>
-<div><dt>VAT registered</dt><dd>{site.legal.vatRegistered ? 'Yes' : 'No'}</dd></div>
+<div><dt>VAT registered</dt><dd>Yes ({site.legal.vat})</dd></div>
 <div><dt>Contact</dt><dd><a className="link-14" href={`mailto:${site.email}`}>{site.email}</a></dd></div>
 <div><dt>Content responsibility</dt><dd>{site.legal.entity}</dd></div>
 </dl>

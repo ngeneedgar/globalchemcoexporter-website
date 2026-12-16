@@ -13,12 +13,13 @@ export const site = {
     countryCode: 'CH',
   },
   legal: {
-    entity: 'Globalchemco ltd',
-    register: 'Commercial register of the Canton of Basel-Stadt',
+    entity: 'Globalchemco Ltd',
+    legalForm: 'a private limited company (GmbH)',
+    register: 'commercial register of the Canton of Basel-Stadt',
     uid: 'CHE-621.926.771',
+    vat: 'CHE-621.926.771 MWST',
     representative: 'Shawn Davis Roland',
-    vatRegistered: true,
-    registerOffice: 'Handelsregisteramt Basel-Stadt, Spiegelgasse 12, 4001 Basel',
+    registerOffice: 'Handelsregisteramt Basel-Stadt, Spiegelgasse 12, 4051 Basel',
   },
   disclaimer:
     'Information on this website is general corporate information. It does not constitute a safety data sheet, technical specification, regulatory approval or authorization to purchase or use any chemical substance.',
@@ -43,7 +44,7 @@ export const footerNav = [
   ] },
   { heading: 'Our work', links: [
     { href: '/products', label: 'Fertilizer products' },
-    { href: '/sectors', label: 'Chemical sectors' },
+    { href: '/sectors', label: 'Fertilizer sectors' },
     { href: '/quality', label: 'Quality & stewardship' },
     { href: '/responsible-trade', label: 'Responsible trade' },
   ] },

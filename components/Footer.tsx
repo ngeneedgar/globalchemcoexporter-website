@@ -30,7 +30,15 @@ export default function Footer() {
         </div>
         <div className="box-23">
           <p className="text-10">{site.disclaimer}</p>
-          <p className="text-11">© {new Date().getFullYear()} {site.name}</p>
+          <p className="text-11 footer-legal">
+            <span>© {new Date().getFullYear()} {site.legal.entity}</span>
+            <span>{address.street}</span>
+            <span>{address.postalCode} {address.city}</span>
+            <span>UID {site.legal.uid}</span>
+            <span>VAT {site.legal.vat}</span>
+            <Link href="/privacy">Privacy</Link>
+            <Link href="/legal">Legal</Link>
+          </p>
         </div>
       </div>
     </footer>

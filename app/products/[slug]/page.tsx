@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Arrow from '@/components/Arrow';
 import InquiryForm from '@/components/InquiryForm';
+import PhotoCredits from '@/components/PhotoCredits';
 import { pageMeta } from '@/lib/meta';
 import { getProduct, products } from '@/lib/products';
 import { site } from '@/lib/site';
@@ -59,7 +60,7 @@ export default async function ProductPage({ params }: Props) {
               <img className="image-2" src={p.image.src} width={760} height={570} alt={p.image.alt} fetchPriority="high" />
             </div>
           </div>
-          {p.image.credit && <p className="photo-credit">Photo: {p.image.credit}</p>}
+          {p.image.credit && <p className="photo-credit">Photo: <a href={p.image.creditUrl} rel="noopener">{p.image.credit}</a></p>}
         </div>
       </section>
 
@@ -147,6 +148,7 @@ export default async function ProductPage({ params }: Props) {
               </Link>
             ))}
           </div>
+          <PhotoCredits items={others} />
         </div>
       </section>
     </main>

@@ -11,7 +11,7 @@ export type Product = {
   formula: string;
   cas: string;
   hs: string;
-  image: { src: string; alt: string; credit?: string };
+  image: { src: string; alt: string; credit?: string; creditUrl?: string };
   summary: string;
   about: string[];
   forms: string[];
@@ -37,7 +37,7 @@ export const products: Product[] = [
     formula: 'CO(NH₂)₂',
     cas: '57-13-6',
     hs: '3102.10',
-    image: { src: '/images/sector-nitrogen.jpg', alt: 'White urea granules' },
+    image: { src: '/images/products/urea.jpg', alt: 'Sample of white urea granules', credit: 'LHcheM, Wikimedia Commons, CC BY-SA 3.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Sample_of_Urea.jpg' },
     summary: 'The most concentrated solid nitrogen fertilizer, supplied prilled or granular.',
     about: [
       'Urea carries 46% nitrogen, the highest of any common solid fertilizer, which keeps freight and handling cost per unit of nitrogen low.',
@@ -45,6 +45,7 @@ export const products: Product[] = [
     ],
     forms: ['Granular', 'Prilled'],
     specs: [
+      { label: 'Grades', value: 'Agricultural grade; technical grade per supplier specification' },
       { label: 'Total nitrogen (N)', value: '46.0% min' },
       { label: 'Biuret', value: '1.0% max' },
       { label: 'Moisture', value: '0.5% max' },
@@ -65,7 +66,7 @@ export const products: Product[] = [
     formula: '(NH₄)₂SO₄',
     cas: '7783-20-2',
     hs: '3102.21',
-    image: { src: '/images/sample-jars.jpg', alt: 'Ammonium sulphate crystals' },
+    image: { src: '/images/products/ammonium-sulphate.jpg', alt: 'Sample of ammonium sulphate crystals', credit: 'Adam Rędzikowski, Wikimedia Commons, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Ammonium_sulfate_sample.jpg' },
     summary: 'Nitrogen plus sulphur in one product, for sulphur-deficient and alkaline soils.',
     about: [
       'Ammonium sulphate supplies 21% nitrogen and 24% sulphur. The sulphur supports protein formation in crops such as oilseeds and pulses.',
@@ -73,6 +74,7 @@ export const products: Product[] = [
     ],
     forms: ['Crystalline', 'Granular'],
     specs: [
+      { label: 'Grades', value: 'Crystal or granular, per supplier specification' },
       { label: 'Nitrogen (N)', value: '21.0% min' },
       { label: 'Sulphur (S)', value: '24.0% min' },
       { label: 'Moisture', value: '1.0% max' },
@@ -93,7 +95,7 @@ export const products: Product[] = [
     formula: '(NH₄)₂HPO₄',
     cas: '7783-28-0',
     hs: '3105.30',
-    image: { src: '/images/sector-phosphate.jpg', alt: 'Dark DAP granules' },
+    image: { src: '/images/products/dap.jpg', alt: 'Diammonium phosphate (DAP) granules', credit: 'Suyash Dwivedi, Wikimedia Commons, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:DAP_(Diammonium_Phosphate)_Granules_(1).jpg' },
     summary: 'The most widely traded phosphate fertilizer, with nitrogen for early growth.',
     about: [
       'DAP combines 46% phosphate (P₂O₅) with 18% nitrogen. Phosphorus drives root development, energy transfer and seed formation.',
@@ -147,7 +149,7 @@ export const products: Product[] = [
     formula: 'KCl',
     cas: '7447-40-7',
     hs: '3104.20',
-    image: { src: '/images/sector-potash.jpg', alt: 'Pink and white potash crystals' },
+    image: { src: '/images/products/mop.jpg', alt: 'Compacted fertilizer-grade potassium chloride', credit: 'Abbas cucaniensis, Wikimedia Commons, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:Compacted_potassium_chloride,_fertilizer_grade.jpg' },
     summary: 'Potassium chloride, the main source of potassium for crops.',
     about: [
       'MOP supplies 60% K₂O. Potassium regulates water use, strengthens stems and improves crop quality and disease tolerance.',
@@ -173,9 +175,9 @@ export const products: Product[] = [
     grade: 'Multiple grades',
     category: 'Compound',
     formula: 'Blend; no single formula',
-    cas: 'None (mixture)',
+    cas: 'Multiple (recorded per N-P-K grade)',
     hs: '3105.20',
-    image: { src: '/images/sector-compound.jpg', alt: 'Multi-coloured compound fertilizer granules' },
+    image: { src: '/images/products/npk.jpg', alt: 'NPK 19-19-19 compound fertilizer', credit: 'Suyash Dwivedi, Wikimedia Commons, CC BY-SA 4.0', creditUrl: 'https://commons.wikimedia.org/wiki/File:NPK_19-19-19_Fertilizer_(1).jpg' },
     summary: 'Nitrogen, phosphate and potash in one granule, in stated ratios.',
     about: [
       'Compound NPK fertilizers deliver all three primary nutrients in every granule, giving an even spread and a single application.',
@@ -183,6 +185,7 @@ export const products: Product[] = [
     ],
     forms: ['Granular compound', 'Water-soluble'],
     specs: [
+      { label: 'CAS', value: 'Multiple; recorded per N-P-K ratio, form and particle size' },
       { label: 'Common grades', value: '15-15-15, 16-16-16, 20-10-10, 12-12-17 + 2MgO, 19-19-19 (water-soluble)' },
       { label: 'Custom ratios', value: 'On request' },
       { label: 'Moisture', value: '1.5% max' },

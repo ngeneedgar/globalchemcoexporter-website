@@ -2,28 +2,119 @@ import Link from 'next/link';
 import { site } from '@/lib/site';
 import { pageMeta } from '@/lib/meta';
 
-export const metadata = pageMeta('Privacy notice | Globalchemcoexporter', 'How Globalchemcoexporter handles personal information.', '/privacy', { noindex: true });
+export const metadata = pageMeta('Privacy notice | Globalchemcoexporter', 'How Globalchemcoexporter handles personal data under the Swiss Data Protection Act and, where it applies, the GDPR.', '/privacy');
+
+const VERSION = 'v1.0';
+const DATE = '16 December 2026';
 
 export default function PrivacyPage() {
+  const { address, legal } = site;
   return (
-<main id="main">
-<section className="section-7">
-<div className="box-24">
-<nav className="nav-3" aria-label="Breadcrumb">
-<Link className="link-13" href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Privacy notice</span></nav>
-<div className="box-25"><div><h1 className="title-2">Privacy notice</h1>
-<p className="text-12">How Globalchemcoexporter handles personal information.</p>
-</div>
-<div className="box-26"><img className="image-2" src="/images/sector-potash.jpg" width="760" height="570" alt="Pink and white mineral crystals" fetchPriority="high" /></div>
-</div>
-</div>
-</section>
-<section className="section-2">
-<div className="box-5"><div className="box-6"><h2 className="heading-1">Notice in preparation</h2>
-<p className="text-13">Our privacy notice is being prepared and will be published here after legal review. Until then, for any question about personal information, please contact us at {site.email}.</p>
-</div>
-</div>
-</section>
-</main>
+    <main id="main">
+      <section className="section-7">
+        <div className="box-24">
+          <nav className="nav-3" aria-label="Breadcrumb">
+            <Link className="link-13" href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Privacy notice</span>
+          </nav>
+          <div className="box-25">
+            <div>
+              <h1 className="title-2">Privacy notice</h1>
+              <p className="text-12">{VERSION} · {DATE}</p>
+            </div>
+            <div className="box-26"><img className="image-2" src="/images/sector-potash.jpg" width={760} height={570} alt="" fetchPriority="high" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-2">
+        <div className="box-5">
+          <div className="prose">
+            <h2>1. Controller</h2>
+            <p>
+              {site.name}, operated by {legal.entity}, {address.street}, {address.postalCode} {address.city}, {address.country}, UID {legal.uid}.
+              Contact: <a href={`mailto:${site.email}?subject=Data%20protection`}>{site.email}</a>, subject &ldquo;Data protection&rdquo;.
+              No data protection adviser has been appointed.
+            </p>
+
+            <h2>2. Scope and terms</h2>
+            <p>
+              This notice covers this website and general and product enquiries. &ldquo;Personal data&rdquo; means data relating to an identified or
+              identifiable person (Art. 5 lit. a DSG); &ldquo;processing&rdquo; means any handling of such data (Art. 5 lit. d DSG); &ldquo;controller&rdquo;
+              means the entity deciding the purpose and means of processing (Art. 5 lit. j DSG).
+            </p>
+
+            <h2>3. Processing by purpose</h2>
+            <div className="table-scroll">
+              <table className="spec-table privacy-table">
+                <thead><tr><th scope="col">Purpose</th><th scope="col">Data</th><th scope="col">Retention</th><th scope="col">Legal basis</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">(a) Website delivery and security</th>
+                    <td>IP address, timestamp, URL, referrer, browser string, server logs</td>
+                    <td>90 days</td>
+                    <td>Overriding private interest (Art. 31 DSG); GDPR Art. 6(1)(f)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">(b) Enquiries and product inquiries</th>
+                    <td>Name, email, organisation, message; for product inquiries also phone number (optional), product, quantity, destination, Incoterm and packaging</td>
+                    <td>10 years (Art. 958f CO)</td>
+                    <td>Contract or contract initiation (Art. 31 DSG); GDPR Art. 6(1)(b) and (f)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">(c) Marketing</th>
+                    <td>Name, email, interest profile</td>
+                    <td>6 months after the end of the contract</td>
+                    <td>Consent (Art. 6 DSG), which you can withdraw at any time</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              We measure visits with privacy-friendly, aggregated statistics (Vercel Web Analytics and Speed Insights). They do not use cookies
+              and do not identify individual visitors.
+            </p>
+
+            <h2>4. Cookies</h2>
+            <p>This website does not set cookies.</p>
+
+            <h2>5. Recipients</h2>
+            <ul>
+              <li>Hosting: Vercel Inc., United States</li>
+              <li>Email delivery for the contact and inquiry forms: Resend (Plus Five Five, Inc.), United States</li>
+              <li>IT support</li>
+            </ul>
+            <p>We have written processing agreements with these providers. We disclose data to authorities only where we are legally obliged to.</p>
+
+            <h2>6. Transfers abroad</h2>
+            <p>
+              Personal data is transferred to the United States for hosting and email delivery, under the Swiss-U.S. Data Privacy Framework where the
+              recipient is certified, and otherwise under standard contractual clauses. Transfers to the EU/EEA are covered by Switzerland&apos;s
+              adequacy recognition.
+            </p>
+
+            <h2>7. Your rights</h2>
+            <p>
+              You have the right to access, rectification, erasure, restriction, data portability and objection, and to withdraw consent. You can
+              complain to the Federal Data Protection and Information Commissioner (FDPIC), Feldeggweg 1, 3003 Bern, or, in the EU, to your national
+              supervisory authority.
+            </p>
+
+            <h2>8. Obligation to provide data</h2>
+            <p>Server logs are created on every visit. Enquiry data is processed only if you write to us.</p>
+
+            <h2>9. GDPR</h2>
+            <p>
+              Where the GDPR applies (Art. 3(2) GDPR), the legal bases under Art. 6(1) are those listed in section 3, the information required by
+              Art. 13 is set out in this notice, and you can exercise your rights under Art. 15–22 GDPR by writing to us, in addition to the FDPIC route.
+            </p>
+
+            <h2>10. Versions</h2>
+            <table className="spec-table">
+              <tbody><tr><th scope="row">{VERSION}</th><td>{DATE}: first published version</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }

@@ -399,3 +399,33 @@ html.menu-open .header-1 { transform: none; }
 
 /* Seven nav items: tighten spacing on smaller desktops */
 @media (min-width: 1081px) and (max-width: 1320px) { .nav-1 { gap: 26px; } .link-2 { font-size: 16px; } }
+.photo-credit a { color: inherit; }
+.product-card-media .image-2, .box-26 .image-2 { object-fit: cover; }
+.card-credits { margin: 20px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-muted); }
+.card-credits a { color: inherit; }
+
+/* Footer legal line: items separated by dots, wraps cleanly on phones */
+.footer-legal { display: flex; flex-wrap: wrap; gap: 4px 0; }
+.footer-legal > * { white-space: nowrap; }
+.footer-legal > *:not(:last-child)::after { content: "·"; margin: 0 10px; opacity: .6; }
+.footer-legal a { color: inherit; }
+
+/* Long-form legal text */
+.prose { max-width: 820px; }
+.prose h2 { margin: 40px 0 12px; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.2; color: var(--ink); }
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose li { font-size: 17px; line-height: 1.65; color: var(--text-muted); }
+.prose p { margin: 0 0 16px; }
+.prose ul { margin: 0 0 16px; padding-left: 20px; }
+.prose a { color: var(--link); overflow-wrap: anywhere; }
+.table-scroll { margin: 0 0 16px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.privacy-table thead th { font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); background: var(--surface-light); }
+.privacy-table th[scope="row"] { width: auto; }
+@media (max-width: 520px) {
+  .privacy-table thead { display: none; }
+  .privacy-table td::before { display: block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--ink); margin-bottom: 2px; }
+  .privacy-table td:nth-of-type(1)::before { content: "Data"; }
+  .privacy-table td:nth-of-type(2)::before { content: "Retention"; }
+  .privacy-table td:nth-of-type(3)::before { content: "Legal basis"; }
+}
+.review-meta { margin: 12px 0 0; font-size: 14px; color: var(--text-muted); }

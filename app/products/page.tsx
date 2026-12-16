@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import InquiryForm from '@/components/InquiryForm';
+import PhotoCredits from '@/components/PhotoCredits';
 import { pageMeta } from '@/lib/meta';
 import { products } from '@/lib/products';
 
@@ -47,6 +48,7 @@ export default function ProductsPage() {
               </Link>
             ))}
           </div>
+          <PhotoCredits items={products} />
         </div>
       </section>
 

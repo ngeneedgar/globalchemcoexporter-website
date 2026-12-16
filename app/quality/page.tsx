@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
 import { pageMeta } from '@/lib/meta';
+import { site } from '@/lib/site';
 
 export const metadata = pageMeta('Quality & Stewardship | Globalchemcoexporter', 'How Globalchemcoexporter approaches substance identity, documentation and stewardship.', '/quality');
 
@@ -21,13 +22,16 @@ export default function QualityPage() {
 <section className="section-2">
 <div className="box-5"><h2 className="heading-5">What we check, and why</h2>
 <div><div className="box-27"><h3 className="subheading-3">Identity</h3>
-<p className="text-7">Names and abbreviations vary between suppliers. Substance identity is checked against authoritative records and supplier documentation.</p>
+<p className="text-7">Names and abbreviations vary between suppliers. Substance identity is checked against authoritative records and supplier documentation. A CAS number identifies a substance; it does not establish grade, purity or legal status.</p>
 </div>
 <div className="box-27"><h3 className="subheading-3">Grade and composition</h3>
 <p className="text-7">Nutrient content, physical form and particle size vary by supplier, so they are recorded and never assumed.</p>
 </div>
 <div className="box-27"><h3 className="subheading-3">Documents</h3>
 <p className="text-7">Only genuine, current and authorized documents are used. Each has an issuer, a revision and a responsible reviewer.</p>
+</div>
+<div className="box-27"><h3 className="subheading-3">Regulation</h3>
+<p className="text-7">Rules such as chemical registration and classification (for example REACH and CLP in the EU) and national fertilizer registration and labelling depend on the jurisdiction, the product and its use. They are checked for each destination.</p>
 </div>
 <div className="box-27"><h3 className="subheading-3">Corrections</h3>
 <p className="text-7">Changes to product information are recorded, so that a correction can be traced.</p>
@@ -42,6 +46,7 @@ export default function QualityPage() {
 </div>
 <div><h2 className="heading-2">Information that supports dialogue</h2>
 <p className="text-13">Our public communications are intended to support informed corporate dialogue, not replace professional safety or regulatory advice.</p>
+<p className="text-13">{site.disclaimer}</p>
 </div>
 </div>
 </div>

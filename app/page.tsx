@@ -35,7 +35,7 @@ export default function HomePage() {
 </div>
 </section>
 <section className="section-3">
-<div className="box-5"><div className="box-7"><h2 className="heading-1">Chemical sectors</h2>
+<div className="box-5"><div className="box-7"><h2 className="heading-1">Fertilizer sectors</h2>
 <Link className="link-7" href="/products">View all products<Arrow /></Link></div>
 <div className="box-8"><article className="article-1">
 <div className="box-9"><img className="image-2" src="/images/sector-nitrogen.jpg" width="760" height="570" alt="White fertilizer granules" loading="lazy" /></div>
@@ -100,7 +100,7 @@ export default function HomePage() {
 <Link className="link-7" href="/insights">View all insights<Arrow /></Link></div>
 <div className="box-20"><article className="article-3">
 <p className="text-6">Explainer</p>
-<h3 className="subheading-2">What a CAS number does and does not tell you</h3>
+<h3 className="subheading-2">Why a CAS number isn’t a grade</h3>
 <div className="box-11"><p className="text-7">A CAS number identifies a substance. It says nothing about grade or purity.</p>
 </div>
 <Link className="link-7" href="/insights#cas">Read more<Arrow /></Link></article>
