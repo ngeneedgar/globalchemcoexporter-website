@@ -10,6 +10,9 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Local dev on the exFAT SSD: macOS writes ._ files into the image cache and the
+  // optimiser serves them as broken images. Serve originals locally; production stays optimised.
+  images: { unoptimized: process.env.NODE_ENV === 'development' },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
