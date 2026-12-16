@@ -321,7 +321,6 @@ html.menu-open .header-1 { transform: none; }
 .product-actions { margin-top: 8px; }
 .link-6.on-light { color: var(--ink); border-color: var(--ink); }
 @media (hover: hover) and (pointer: fine) { .link-6.on-light:hover { background-color: rgba(10,28,36,.06); } }
-.photo-credit { margin: 12px 0 0; font-size: 13px; color: var(--text-muted); text-align: right; }
 
 .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
 .product-card {
@@ -399,10 +398,7 @@ html.menu-open .header-1 { transform: none; }
 
 /* Seven nav items: tighten spacing on smaller desktops */
 @media (min-width: 1081px) and (max-width: 1320px) { .nav-1 { gap: 26px; } .link-2 { font-size: 16px; } }
-.photo-credit a { color: inherit; }
 .product-card-media .image-2, .box-26 .image-2 { object-fit: cover; }
-.card-credits { margin: 20px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-muted); }
-.card-credits a { color: inherit; }
 
 /* Footer legal line: items separated by dots, wraps cleanly on phones */
 .footer-legal { display: flex; flex-wrap: wrap; gap: 4px 0; }

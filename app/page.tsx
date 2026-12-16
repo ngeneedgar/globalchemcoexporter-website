@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import Arrow from '@/components/Arrow';
+import { products } from '@/lib/products';
 import { pageMeta } from '@/lib/meta';
 import { site } from '@/lib/site';
 
@@ -35,38 +36,26 @@ export default function HomePage() {
 </div>
 </div>
 </section>
-<section className="section-3">
-<div className="box-5"><div className="box-7"><h2 className="heading-1">Fertilizer sectors</h2>
+<section className="section-3" id="products">
+<div className="box-5"><div className="box-7"><h2 className="heading-1">Our fertilizer products</h2>
 <Link className="link-7" href="/products">View all products<Arrow /></Link></div>
-<div className="box-8"><article className="article-1">
-<div className="box-9"><Image className="image-2" src="/images/sector-nitrogen.jpg" width="760" height="570" alt="White fertilizer granules" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
-<div className="box-10"><h3 className="subheading-1">Nitrogen</h3>
-<div className="box-11"><p className="text-3">Nitrogen compounds support leaf and stem growth in crops and feed a wide range of industrial processes.</p>
+<div className="product-grid">
+{products.map((p) => (
+<Link key={p.slug} href={`/products/${p.slug}`} className="product-card">
+<div className="product-card-media">
+<Image className="image-2" src={p.image.src} width={760} height={570} alt={p.image.alt} sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" />
+<span className="grade-badge">{p.grade}</span>
 </div>
-<Link className="link-7" href="/products/urea">Discover more<Arrow /></Link></div>
-</article>
-<article className="article-1">
-<div className="box-9"><Image className="image-2" src="/images/sector-phosphate.jpg" width="1000" height="750" alt="Dark grey fertilizer granules" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
-<div className="box-10"><h3 className="subheading-1">Phosphate</h3>
-<div className="box-11"><p className="text-3">Phosphates carry phosphorus, an element that plants need for roots, energy transfer and seed formation.</p>
+<div className="product-card-body">
+<p className="text-6">{p.category}</p>
+<h3 className="subheading-1">{p.name}</h3>
+<p className="text-3">{p.summary}</p>
+<span className="link-7">View specifications<Arrow /></span>
 </div>
-<Link className="link-7" href="/products/dap">Discover more<Arrow /></Link></div>
-</article>
-<article className="article-1">
-<div className="box-9"><Image className="image-2" src="/images/sector-potash.jpg" width="760" height="570" alt="Pink and white mineral crystals" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
-<div className="box-10"><h3 className="subheading-1">Potash</h3>
-<div className="box-11"><p className="text-3">Potash is the common name for potassium salts, which help plants to regulate water.</p>
+</Link>
+))}
 </div>
-<Link className="link-7" href="/products/mop">Discover more<Arrow /></Link></div>
-</article>
-<article className="article-1">
-<div className="box-9"><Image className="image-2" src="/images/sector-compound.jpg" width="1000" height="750" alt="Blended fertilizer granules in several colours" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 33vw" /></div>
-<div className="box-10"><h3 className="subheading-1">Compound fertilizers</h3>
-<div className="box-11"><p className="text-3">Compound fertilizers combine nitrogen, phosphorus and potassium in stated ratios.</p>
-</div>
-<Link className="link-7" href="/products/npk">Discover more<Arrow /></Link></div>
-</article>
-</div>
+<p className="text-3" style={{ marginTop: 24 }}><Link className="link-7" href="/products#inquiry">Request an offer<Arrow /></Link></p>
 </div>
 </section>
 <section className="section-2">
