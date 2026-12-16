@@ -12,6 +12,14 @@ export const site = {
     country: 'Switzerland',
     countryCode: 'CH',
   },
+  legal: {
+    entity: 'Globalchemco ltd',
+    register: 'Commercial register of the Canton of Basel-Stadt',
+    uid: 'CHE-621.926.771',
+    representative: 'Shawn Davis Roland',
+    vatRegistered: true,
+    registerOffice: 'Handelsregisteramt Basel-Stadt, Spiegelgasse 12, 4001 Basel',
+  },
   disclaimer:
     'Information on this website is general corporate information. It does not constitute a safety data sheet, technical specification, regulatory approval or authorization to purchase or use any chemical substance.',
 };
@@ -19,6 +27,7 @@ export const site = {
 export const siteHost = site.url.replace(/^https?:\/\//, '');
 
 export const mainNav = [
+  { href: '/products', label: 'Products' },
   { href: '/about', label: 'About' },
   { href: '/sectors', label: 'Sectors' },
   { href: '/quality', label: 'Quality' },
@@ -33,6 +42,7 @@ export const footerNav = [
     { href: '/contact', label: 'Contact' },
   ] },
   { heading: 'Our work', links: [
+    { href: '/products', label: 'Fertilizer products' },
     { href: '/sectors', label: 'Chemical sectors' },
     { href: '/quality', label: 'Quality & stewardship' },
     { href: '/responsible-trade', label: 'Responsible trade' },
