@@ -35,7 +35,8 @@ export default function Motion() {
           io.unobserve(e.target);
         }
       }),
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 },
+      // Start before the element reaches the screen so fast scrolling on phones never shows blank areas.
+      { rootMargin: '0px 0px 25% 0px', threshold: 0 },
     );
     items.forEach((el) => {
       // Already on screen at load: show without waiting.
