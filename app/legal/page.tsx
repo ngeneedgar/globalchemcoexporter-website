@@ -2,7 +2,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { pageMeta } from '@/lib/meta';
 import { site } from '@/lib/site';
-import { products } from '@/lib/products';
 
 export const metadata = pageMeta('Legal notice | Globalchemcoexporter', 'How to use the information on this website.', '/legal');
 
@@ -40,8 +39,6 @@ export default function LegalPage() {
 <section className="section-2">
 <div className="box-5"><div className="box-6"><h2 className="heading-1">Use of this website</h2>
 <p className="text-13">Information on this website is general corporate information. It does not constitute a safety data sheet, technical specification, regulatory approval or authorization to purchase or use any chemical substance.</p>
-<h3 className="subheading-1" id="image-credits" style={{ marginTop: 32 }}>Image credits</h3>
-<ul className="text-13">{products.filter((p) => p.image.credit).map((p) => <li key={p.slug}>{p.name}: <a href={p.image.creditUrl} rel="noopener">{p.image.credit}</a></li>)}</ul>
 </div>
 </div>
 </section>

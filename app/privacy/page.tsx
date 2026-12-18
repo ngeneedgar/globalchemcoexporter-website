@@ -5,8 +5,6 @@ import { pageMeta } from '@/lib/meta';
 
 export const metadata = pageMeta('Privacy notice | Globalchemcoexporter', 'How Globalchemcoexporter handles personal data under the Swiss Data Protection Act and, where it applies, the GDPR.', '/privacy');
 
-const VERSION = 'v1.0';
-const DATE = '16 December 2026';
 
 export default function PrivacyPage() {
   const { address, legal } = site;
@@ -20,7 +18,6 @@ export default function PrivacyPage() {
           <div className="box-25">
             <div>
               <h1 className="title-2">Privacy notice</h1>
-              <p className="text-12">{VERSION} · {DATE}</p>
             </div>
             <div className="box-26"><Image className="image-2" src="/images/sector-potash.jpg" width={760} height={570} alt="" sizes="100vw" preload /></div>
           </div>
@@ -113,11 +110,6 @@ export default function PrivacyPage() {
               Where the GDPR applies (Art. 3(2) GDPR), the legal bases under Art. 6(1) are those listed in section 3, the information required by
               Art. 13 is set out in this notice, and you can exercise your rights under Art. 15–22 GDPR by writing to us, in addition to the FDPIC route.
             </p>
-
-            <h2>10. Versions</h2>
-            <table className="spec-table">
-              <tbody><tr><th scope="row">{VERSION}</th><td>{DATE}: first published version</td></tr></tbody>
-            </table>
           </div>
         </div>
       </section>
