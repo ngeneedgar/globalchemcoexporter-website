@@ -73,7 +73,28 @@ export default function PrivacyPage() {
             </p>
 
             <h2>4. Cookies</h2>
-            <p>This website does not set cookies.</p>
+            <p>
+              Cookies are small text files that a website stores in your browser. This website does not set any cookies of its own, and it does not use
+              advertising, tracking or social media cookies. For that reason we do not show a cookie banner.
+            </p>
+            <ul>
+              <li>
+                <strong>Visit statistics:</strong> Vercel Web Analytics and Speed Insights work without cookies and without identifying individual
+                visitors (see section 3).
+              </li>
+              <li>
+                <strong>Map on the contact page:</strong> the map is loaded from OpenStreetMap (see section 5). When the map loads, OpenStreetMap may
+                set a short-lived technical cookie that protects its service against abuse. It is not used for advertising or tracking. The OpenStreetMap
+                Foundation privacy policy applies to it.
+              </li>
+              <li>
+                <strong>Forms:</strong> the contact and inquiry forms work without cookies. What you enter is sent only when you press the send button.
+              </li>
+            </ul>
+            <p>
+              You can delete or block cookies at any time in your browser settings. If we ever introduce cookies that are not strictly necessary, we
+              will ask for your consent first and update this notice.
+            </p>
 
             <h2>5. Recipients</h2>
             <ul>
